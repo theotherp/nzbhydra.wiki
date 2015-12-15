@@ -1,19 +1,29 @@
+# Glossary
+| Term  | Info |
+| :-------------: | :------------- |
+| TVDB  | [theTVDB.com](http://thetvdb.com/) identifier for tv shows  |
+| TVRAGE  | [TVRage.com](http://www.tvrage.com/) - crowdsourced tv show database (down atm) |
+| IMDB | [IMDB.com] (http://www.imdb.com/) - Movie/Show identifier |
+| TVMaze| [TVMAZE.com] (http://www.tvmaze.com/) - Community tv show database |
+| Trakt | [Trakt.com] ()|  |
+| TMDB | [TMDB.com] () | | 
+
 # nZEDb Based
 
-| Indexer       | TVDB           | TVRAGE|      IMDB |
-| :------------- |:-------------:| :-----:|      :-----:|
-| 6Box-nzedb  | NO | YES | YES |
+| Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |
+| :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
+| 6Box-nzedb   | NO     | YES   | YES   |       |        |       |
+| nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    |
 
 
 # Newznab Based
 
-| Indexer       | TVDB           | TVRAGE|      IMDB |
-| :------------- |:-------------:| :-----:|      :-----:|
-| 6Box-nzedb  | NO | YES | YES |
-| nzbGeek  | YES| YES | YES |
+| Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |
+| :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
+| NewzTown.co.za | YES    | YES   | YES   | YES   | NO  | NO  |
+| Usenet-Crawler | YES    | YES   | YES   | YES   | NO  | NO  |
+
 # Newznab-tmux Based
 
-
-| Indexer       | TVDB           | TVRAGE|      IMDB |
-| :------------- |:-------------:| :-----:|      :-----:|
-| 6Box-nzedb  | NO | YES | YES |
+| Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |
+| :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
