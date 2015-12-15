@@ -14,6 +14,7 @@
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
 | 6Box-nzedb   | NO     | YES   | YES   |       |        |       |
 | nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    |
+| LuluNZB      | YES    | YES   | YES   | YES   | YES    |YES    |
 
 
 # Newznab Based
@@ -22,8 +23,14 @@
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
 | NewzTown.co.za | YES    | YES   | YES   | YES   | NO  | NO  |
 | Usenet-Crawler | YES    | YES   | YES   | YES   | NO  | NO  |
+| nzbs.in | YES    | YES   | YES   | YES   | NO  | NO  |
+| nzbndx.com | NO  | YES   | YES   | NO| NO  | NO  |
+| m3.indexone | NO  | YES   | YES   | NO| NO  | NO  |
+| AltHub | NO  | NO  | YES   | YES | NO  | NO  |
+| Miatrix| NO  | YES | YES   | YES | NO  | NO  |
 
 # Newznab-tmux Based
 
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|
+| DrunkenSlugs | YES    | YES   | YES   | YES   | YES| YES|
