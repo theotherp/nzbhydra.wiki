@@ -29,7 +29,7 @@
 | AltHub | NO  | NO  | YES   | YES | NO  | NO  ||
 | Miatrix| NO  | YES | YES   | YES | NO  | NO  ||
 | DogNZB| YES | YES | YES   | YES | ?  | ?  |https://api.dognzb.cr|
-| NZBs.org| YES | YES | YES   | ? | ?  | ?  |https://nzbs.org|
+| NZBs.org| YES | YES | YES   | NO | ?  | ?  |https://nzbs.org|
 
 # Newznab-tmux Based
 
