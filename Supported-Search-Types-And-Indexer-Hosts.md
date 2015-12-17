@@ -13,20 +13,20 @@
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
 | 6Box-nzedb   | NO     | YES   | YES   |       |        |       |https://nzedb.6box.me|
-| nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    ||
-| LuluNZB      | YES    | YES   | YES   | YES   | YES    |YES    ||
+| nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    |https://nzb.cat/|
+| LuluNZB      | YES    | YES   | YES   | YES   | YES    |YES    |https://lulunzb.com|
 
 
 # Newznab Based
 
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
-| NewzTown.co.za | YES    | YES   | YES   | YES   | NO  | NO  ||
-| Usenet-Crawler | YES    | YES   | YES   | YES   | NO  | NO  ||
+| NewzTown.co.za | YES    | YES   | YES   | YES   | NO  | NO  |https://newztown.co.za|
+| Usenet-Crawler | YES    | YES   | YES   | YES   | NO  | NO  |https://www.usenet-crawler.com|
 | nzbs.in | YES    | YES   | YES   | YES   | NO  | NO  ||
 | nzbndx.com | NO  | YES   | YES   | NO| NO  | NO  ||
 | m3.indexone | NO  | YES   | YES   | NO| NO  | NO  ||
-| AltHub | NO  | NO  | YES   | YES | NO  | NO  ||
+| AltHub | NO  | NO  | YES   | YES | NO  | NO  |https://api.althub.co.za|
 | Miatrix| NO  | YES | YES   | YES | NO  | NO  ||
 | DogNZB| YES | YES | YES   | YES | ?  | ?  |https://api.dognzb.cr|
 | NZBs.org| YES | YES | YES   | NO | ?  | ?  |https://nzbs.org|
