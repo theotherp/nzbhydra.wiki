@@ -1,0 +1,1 @@
+The start scripts on [HTPC Guies](http://www.htpcguides.com/install-nzbhydra-ubuntu-universal-usenet-searching/) should work.
