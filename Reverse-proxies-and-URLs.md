@@ -30,8 +30,8 @@ The last two lines of the VirtualHost entry are the important ones.
 		ssl_prefer_server_ciphers  on;
 
 		location /nzbhydra/ {
-			proxy_set_header X-Forwarded-Host $host;
-			proxy_set_header X-Forwarded-Server $host;
+			proxy_set_header X-Forwarded-Host $host; #You might need to include your port if other than 443
+			proxy_set_header X-Forwarded-Server $host; 
 			proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 			proxy_pass http://localhost:5075/nzbhydra/;
 		}
