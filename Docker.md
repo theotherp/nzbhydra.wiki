@@ -1,4 +1,11 @@
-Note: This was not done by me (TheOtherP) and I cannot provide support. You can also try https://hub.docker.com/r/linuxserver/hydra/ but it is not maintained by me so I can give no support there either.
+Currently there are two options:
+
+1. Use the docker container kindly supplied by [Linuxserver.io](https://forum.linuxserver.io/index.php?threads/support-linuxserver-io-hydra.499/). Please ask any questions on that forum or their IRC: #linuxserver@freenode Please do not message me on reddit. If you raise an issue on GitHub I will relay that issue but direct contact to the maintainer should be preferred.
+
+2. You can use the docker file supplied with the source build. It was not created by me. Take it as it is. I cannot support it because I know nothing about docker. See below for basic instructions.
+ 
+
+## DIY Docker
 
 Included with the source is build is a Dockerfile and a Docker Compose template to run this project within a Docker container. Prerequisites is to have Docker installed. If you'd like to run this within Docker Compose, you will need to have that installed as well. All of the following instructions for Docker assume you are in the root directory of this project.
 
