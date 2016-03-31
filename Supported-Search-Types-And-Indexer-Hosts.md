@@ -14,6 +14,7 @@
 | :------------|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
 | 6Box-nzedb   | NO     | YES   | YES   |       |        |       |https://nzedb.6box.me|
 | nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    |https://nzb.cat/|
+| NZBFinder    | YES    | YES   | YES   | YES   | YES    |YES    |https://nzbfinder.ws/|
 | LuluNZB      | YES    | YES   | YES   | YES   | YES    |YES    |https://lulunzb.com|
 
 
