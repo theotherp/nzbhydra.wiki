@@ -1,3 +1,5 @@
 Welcome to the nzbhydra wiki!
 
-To get started visit these excellent guides by blindpet: http://www.htpcguides.com/install-nzbhydra-windows-for-universal-usenet-searching/ and http://www.htpcguides.com/install-nzbhydra-ubuntu-universal-usenet-searching/
+If you run Ubuntu (or Linux in general) to get started visit this excellent guide by blindpet: http://www.htpcguides.com/install-nzbhydra-ubuntu-universal-usenet-searching/
+
+For windows use the latest binary release as described in the readme. Just extract the ZIP somewhere and start NZBHydratray.exe.
