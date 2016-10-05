@@ -15,6 +15,7 @@
 | 6Box-nzedb   | NO     | YES   | YES   |       |        |       |https://nzedb.6box.me|
 | nzbCat       | YES    | YES   | YES   | YES   | YES    |YES    |https://nzb.cat/|
 | NZBFinder    | YES    | YES   | YES   | YES   | YES    |YES    |https://nzbfinder.ws/|
+| DrunkenSlug | YES    | YES   | YES   | YES   | YES    | YES   |https://drunkenslug.com|
 | LuluNZB      | YES    | YES   | YES   | YES   | YES    |YES    |https://lulunzb.com|
 
 
@@ -36,7 +37,7 @@
 
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
 | :------------:|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
-| DrunkenSlugs | YES    | No results| YES   | YES   | YES| YES|https://drunkenslug.com|
+
 | nntmux 6box| YES | YES| YES| ?   | YES| YES|https://nn-tmux.6box.me|
 
 # Unknown backend
