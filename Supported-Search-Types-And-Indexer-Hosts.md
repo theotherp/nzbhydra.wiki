@@ -37,7 +37,6 @@
 
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
 | :------------:|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
-
 | nntmux 6box| YES | YES| YES| ?   | YES| YES|https://nn-tmux.6box.me|
 
 # Unknown backend
