@@ -1,4 +1,4 @@
-You can create a macOS service with launchd. It will keep NZB Hydra alive and will start the program at boot. To do this, create this file from the terminal:
+You can create a macOS service with launchd. It will keep NZBHydra alive and will start the program at boot. To do this, create this file from the terminal:
 
     nano ~/Library/LaunchAgents/com.theotherp.nzbhydra.plist
 
