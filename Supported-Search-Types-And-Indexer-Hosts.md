@@ -32,6 +32,7 @@
 | Miatrix| NO  | YES | YES   | YES | NO  | NO  ||
 | DogNZB| YES | YES | YES   | YES | ?  | ?  |https://api.dognzb.cr|
 | NZBs.org| YES | YES | YES   | NO | ?  | ?  |https://nzbs.org|
+| OMGWTFNZBS | YES | YES | YES | YES | NO | NO | https://omgwtfnzbs.me
 
 # Newznab-tmux Based
 
