@@ -39,6 +39,7 @@
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
 | :------------:|:-----:| :-----:|:-----:|:-----:| :-----:|:-----:|:-----:|
 | nntmux 6box| YES | YES| YES| ?   | YES| YES|https://nn-tmux.6box.me|
+| Tabula Rasa| YES | YES| YES| YES   | YES| YES|https://www.tabula-rasa.pw|
 
 # Unknown backend
 | Indexer      | TVDB | TVRAGE  | IMDB  | TVMaze| Trakt  | TMDB  |HOST|
