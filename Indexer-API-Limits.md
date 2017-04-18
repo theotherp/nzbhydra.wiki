@@ -44,3 +44,6 @@
 | NZBFinder.ws       | Basic             | https://nzbfinder.ws           |          | 5,000        | Unlimited     |           | 1 Year                  |                         |                         |
 | NZBFinder.ws       | Pro               | https://nzbfinder.ws           |          | 20,000       | Unlimited     |           | 1 Year                  |                         |                         |
 | NZBFinder.ws       | Elite             | https://nzbfinder.ws           |          | Unlimited    | Unlimited     |           | 1 Year                  |                         |                         |
+| Tabula Rasa       | Free             | https://www.tabula-rasa.pw/           |          | 100    | 10     |           | 1 Year                  |                         |                         |
+| Tabula Rasa       | Supporter             | https://www.tabula-rasa.pw/           |          | 2000    | 2000     |           | 1 Year                  |                         |                         |
+| Tabula Rasa       | Supporter++             | https://www.tabula-rasa.pw/           |          | 5000    | 5000     |           | 1 Year                  |                         |                         |
