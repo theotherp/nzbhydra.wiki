@@ -3,8 +3,8 @@
 | :-------------: | :------------- | :------------- |
 | TVDB  | [theTVDB.com](http://thetvdb.com/) identifier for tv shows  | For TV searches|
 | TVRAGE  | [TVRage.com](http://www.tvrage.com/) - crowdsourced tv show database (down atm) |For TV searches|
-| IMDB | [IMDB.com] (http://www.imdb.com/) - Movie/Show identifier |For movie searches|
-| TVMaze| [TVMAZE.com] (http://www.tvmaze.com/) - Community tv show database |For conversion between TVRage and TVDB|
+| IMDB | [IMDB.com](http://www.imdb.com/) - Movie/Show identifier |For movie searches|
+| TVMaze| [TVMAZE.com](http://www.tvmaze.com/) - Community tv show database |For conversion between TVRage and TVDB|
 | Trakt | [Trakt.com] ()|Not implemented yet|
 | TMDB | [TMDB.com] () |Not implemented yet | 
 
