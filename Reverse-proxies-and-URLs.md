@@ -13,7 +13,7 @@
 		ProxyPass /nzbhydra/ http://127.0.0.1:5075/nzbhydra/
 		ProxyPassReverse /nzbhydra/ http://127.0.0.1:5075/nzbhydra/
 	</VirtualHost>
-The last two lines of the VirtualHost entry are the important ones. Also, deflate mod should be disabled for apache or assets won't be cached. That means that on every page load all javascript files, images, etc. are loaded from the server, potentially resulting in slow page loads and lots of bandwidth usage. See [this](https://bz.apache.org/bugzilla/show_bug.cgi?id=45023) for technical details.
+The last two lines of the VirtualHost entry are the important ones. Also, deflate mod should be disabled for apache or assets won't be cached. That means that on every page load all javascript files, images, etc. are loaded from the server, potentially resulting in slow page loads and lots of bandwidth usage. See [this](https://bz.apache.org/bugzilla/show_bug.cgi?id=45023) for technical details. Make sure to use the path that you used in the config (e.g. "/hydra/" in nginx and "/hydra" in NZBHydra).
 
 # nginx
 	server {
