@@ -9,7 +9,7 @@
 | NZB.su             | Free              | https://api.nzb.su             | Newznab+ |              | 10            |           |                         |                         |                         |
 | NZB.su             | VIP               | https://api.nzb.su             | Newznab+ | 5,000        | 450           |           | 180/360/365 Days        |                         |                         |
 | OMGWTFNZBS.me     | User              | Disabled                       | Custom   | Disabled     | 5             |           |                         | Midnight (unknown zone) | Midnight (unknown zone) |
-| OMGWTFNZBS.me     | VIP               | Custom                         | Custom   | Unlimited    | Unlimited     |           | 365 Days                | Midnight (unknown zone) |                         |
+| OMGWTFNZBS.me     | VIP               | Custom                         | Custom   | 10,000    | Unlimited     |           | 365 Days                | Midnight (unknown zone) |                         |
 | NZB.is             | Free              | https://nzb.is                 | nZEDb    | 5            | 5             |           | Lifetime                |                         |                         |
 | NZB.is             | VIP               | https://nzb.is                 | nZEDb    | 2,000        | 200           |           | Lifetime                |                         |                         |
 | Dusky.Deepcave.net | User              | https://dusky.deepcave.net     | Newznab+ |              | 200           |           | Lifetime                |                         |                         |
