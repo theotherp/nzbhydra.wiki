@@ -1,6 +1,6 @@
 | Indexer            | Membership Status | API URL                        | Software | API Hits/Day | NZB Grabs/Day | Retention | Account Duration        | Counter Reset           | Counter Reset           |
 |--------------------|-------------------|--------------------------------|----------|--------------|---------------|-----------|-------------------------|-------------------------|-------------------------|
-| NZB.cat            | Free              | https://nzb.cat                | nZEDb    | 500          | 50            |           | 60 Days                 |                         |                         |
+| NZB.cat            | Free              | https://nzb.cat                | nZEDb    | 100          | 5            |           | 60 Days                 |                         |                         |
 | NZB.cat            | VIP               | https://nzb.cat                | nZEDb    | 5,000        | 1,000         |           | Lifetime                |                         |                         |
 | Oznzb.com          | Freeloader        | https://api.oznzb.com          | Newznab+ | 5            | 5             |           |                         | Rolling Counter         | Rolling Countdown       |
 | Oznzb.com          | VIP               | https://api.oznzb.com          | Newznab+ | 1,000        | 100           |           | 1 Year                  | Rolling Counter         |                         |
