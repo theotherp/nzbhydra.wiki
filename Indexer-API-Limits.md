@@ -39,7 +39,7 @@
 | CasstormNZB.com    | VIP               | https://nzb.casstormnzb.com    |          | Unlimited    |               |           |                         |                         |                         |
 | PFMonkey           | Free              | Disabled                       |          | Disabled     | 5             |           | Lifetime                |                         |                         |
 | PFMonkey           | VIP               |                                |          | 2,500       | 2,500         |           | Lifetime                |                         |                         |
-| NZBFinder.ws       | Free              | https://nzbfinder.ws           | nZEDb       | 100          | 10            |           | Lifetime                |                         |                         |
+| NZBFinder.ws       | Free              | https://nzbfinder.ws           | nZEDb       | 25          | 5            |           | Lifetime                |                         |                         |
 | NZBFinder.ws       | Basic             | https://nzbfinder.ws           | nZEDb          | 5,000        | Unlimited     |           | 1 Year                  |                         |                         |
 | NZBFinder.ws       | Pro               | https://nzbfinder.ws           | nZEDb         | 20,000       | Unlimited     |           | 1 Year                  |                         |                         |
 | NZBFinder.ws       | Elite             | https://nzbfinder.ws           | nZEDb         | Unlimited    | Unlimited     |           | 1 Year                  |                         |                         |
