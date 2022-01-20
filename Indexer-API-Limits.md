@@ -21,7 +21,7 @@
 | altHUB.co.za       | altBASIC          | Disabled                       | nZEDb    | Disabled     |               |           |                         |                         |                         |
 | altHUB.co.za       | altPRO            | Disabled                       | nZEDb    | Disabled     | Unlimited     |           | Lifetime                |                         |                         |
 | altHUB.co.za       | altUNLIMITED      | https://api.althub.co.za       | nZEDb    | Unlimited    | Unlimited     |           | Lifetime                |                         |                         |
-| SimplyNZBs.com     | Free              | https://simplynzbs.com         |          | 5            | 5             | 2145 Days |                         |                         |                         |
+| SimplyNZBs.com     | Free              | https://simplynzbs.com         |          | 10            | 5             | 2145 Days |                         |                         |                         |
 | SimplyNZBs.com     | VIP               | https://simplynzbs.com         |          | 5,000        | 1,000         | 2145 Days | 1 Year/Lifetime         |                         |                         |
 | NZBPlanet.net      | User              | Disabled                       | Newznab+ | Disabled     | 5             | 200 Days  |                         |                         |                         |
 | NZBPlanet.net      | VIP               | https://api.nzbplanet.net      | Newznab+ | 5,000        | Unlimited     | Unlimited | 1 Year                  |                         |                         |
